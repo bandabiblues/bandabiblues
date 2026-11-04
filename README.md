@@ -1,3 +1,4 @@
 ## I am bandabi
 
-<!-- I am SO freaking lazy
+<!--
+<h1 align="center">Bro is lazy to type smth</h1>
