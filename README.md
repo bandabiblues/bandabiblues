@@ -1,4 +1,5 @@
 ## I am bandabi
 
-<!--
-<h1 align="center">Bro is lazy to type smth</h1>
+![test](https://litter.catbox.moe/m4ensd16gl1g02o4.webp)
+
+this is some testing kind of stuff
