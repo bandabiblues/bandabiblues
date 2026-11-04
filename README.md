@@ -1,4 +1,3 @@
 ## I am bandabi
 
-<!--
-I am SO freaking lazy
+<!-- I am SO freaking lazy
